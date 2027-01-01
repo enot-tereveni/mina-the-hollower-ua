@@ -4,7 +4,7 @@
 
 Пригода в дусі ігор для Game Boy Color від творців Shovel Knight: мишка-дослідниця з батогом рятує проклятий острів.
 
-## [Завантажити 1.0](https://github.com/enot-tereveni/mina-the-hollower-ua/releases/latest/download/UA_mina_the_hollower.zip) (2,2 МБ)
+## [Завантажити 1.1](https://github.com/enot-tereveni/mina-the-hollower-ua/releases/latest/download/UA_mina_the_hollower.zip) (2,3 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/mina-the-hollower.html).
 
