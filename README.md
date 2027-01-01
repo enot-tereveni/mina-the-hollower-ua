@@ -1,8 +1,10 @@
 # Українізатор Mina the Hollower
 
+![Mina the Hollower](https://necro-raccoon.github.io/img/mina-the-hollower-wide.jpg)
+
 Пригода в дусі ігор для Game Boy Color від творців Shovel Knight: мишка-дослідниця з батогом рятує проклятий острів.
 
-## [Завантажити 1.0](https://github.com/Necro-raccoon/necro-raccoon.github.io/releases/download/mina-the-hollower-1.0/UA_mina_the_hollower_1.0.zip) (2,2 МБ)
+## [Завантажити 1.0](https://github.com/enot-tereveni/mina-the-hollower-ua/releases/latest/download/UA_mina_the_hollower.zip) (2,2 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/mina-the-hollower.html).
 
